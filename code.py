@@ -1,0 +1,7 @@
+print("this is South Africa")
+print("this is Nigeria")
+print("this is Kenya")
+print("this is Ghana")
+print("this is Egypt")
+print("this is Morocco")
+print("this is Tunisia")
